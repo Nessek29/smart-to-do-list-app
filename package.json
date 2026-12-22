@@ -1,0 +1,7 @@
+{
+  "name": "smart-to-do-list-app",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
